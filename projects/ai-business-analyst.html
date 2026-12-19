@@ -163,6 +163,25 @@
                 på grund av API-begränsningar.
             </p>
 
+<figure class="report-figure">
+
+    <button class="report-image-button"
+            onclick="document.getElementById('ai-image-dialog').showModal()"
+            aria-label="Förstora AI-utvärderingen">
+
+        <img src="../images/ai-business-analyst.png"
+             alt="AI-utvärdering med 50 testfrågor">
+
+    </button>
+
+    <figcaption>
+        Utvärdering av promptversion V1 med 50 testfrågor,
+        framgångsgrad, svarstid och resultat per kategori.
+        Klicka på bilden för att förstora.
+    </figcaption>
+
+</figure>
+
         </section>
 
         <section class="detail-section">
@@ -187,6 +206,34 @@
     <footer>
         Max B Liljenberg
     </footer>
+
+<dialog id="ai-image-dialog" class="image-dialog">
+
+    <button class="close-image"
+            onclick="document.getElementById('ai-image-dialog').close()"
+            aria-label="Stäng bilden">
+        ✕
+    </button>
+
+    <img src="../images/ai-business-analyst.png"
+         alt="Förstorad AI-utvärdering">
+
+</dialog>
+
+<script>
+
+    const aiImageDialog =
+        document.getElementById("ai-image-dialog");
+
+    aiImageDialog.addEventListener("click", event => {
+
+        if (event.target === aiImageDialog) {
+            aiImageDialog.close();
+        }
+
+    });
+
+</script>
 
 </body>
 

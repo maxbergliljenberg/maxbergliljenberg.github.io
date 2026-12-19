@@ -168,6 +168,24 @@
                 och kampanjer.
             </p>
 
+<figure class="report-figure">
+
+    <button class="report-image-button"
+            onclick="document.getElementById('image-dialog').showModal()"
+            aria-label="Förstora Rossmann-rapporten">
+
+        <img src="../images/rossmann-dashboard.png"
+             alt="Rossmann – Försäljningsanalys i Power BI">
+
+    </button>
+
+    <figcaption>
+        Power BI-rapport med försäljningsanalys.
+        Klicka på bilden för att förstora.
+    </figcaption>
+
+</figure>
+
         </section>
 
         <section class="detail-section">
@@ -192,6 +210,33 @@
     <footer>
         Max B Liljenberg
     </footer>
+
+<dialog id="image-dialog" class="image-dialog">
+
+    <button class="close-image"
+            onclick="document.getElementById('image-dialog').close()"
+            aria-label="Stäng bilden">
+        ✕
+    </button>
+
+    <img src="../images/rossmann-dashboard.png"
+         alt="Förstorad Rossmann-rapport">
+
+</dialog>
+
+<script>
+
+    const imageDialog = document.getElementById("image-dialog");
+
+    imageDialog.addEventListener("click", event => {
+
+        if (event.target === imageDialog) {
+            imageDialog.close();
+        }
+
+    });
+
+</script>
 
 </body>
 
