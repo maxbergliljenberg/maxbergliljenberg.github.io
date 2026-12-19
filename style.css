@@ -597,3 +597,63 @@ a:focus-visible {
     color: #111316;
     border-color: #a8ebd1;
 }
+
+/* Dynamiska resultatkort */
+
+#dynamic-project-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+}
+
+#dynamic-project-metrics .metric {
+    background: #191c20;
+    border: 1px solid #363b40;
+    border-radius: 10px;
+    padding: 24px 18px;
+}
+
+#dynamic-project-metrics .metric strong {
+    display: block;
+    font-size: 30px;
+    font-weight: 600;
+    color: #a8ebd1;
+    margin-bottom: 8px;
+}
+
+#dynamic-project-metrics .metric span {
+    display: block;
+    font-size: 14px;
+    color: #b0b7bf;
+}
+
+@media (max-width: 800px) {
+    #dynamic-project-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.sql-image {
+    padding: 0;
+    background: #111316;
+}
+
+.project-image.sql-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.ames-image {
+    padding: 0;
+    background: #111316;
+}
+
+.project-image.ames-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
