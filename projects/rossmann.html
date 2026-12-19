@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rossmann | Max B Liljenberg</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-links">
+                <a href="../index.html#start">Startsida</a>
+                <a href="../index.html#projekt">Projekt</a>
+                <a href="../index.html#kontakt">Kontakt</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="project-detail">
+
+        <a class="back-link" href="../index.html#projekt">
+            ← Alla projekt
+        </a>
+
+        <section class="detail-hero">
+
+            <p class="eyebrow">
+                PREDIKTIV ANALYS · MACHINE LEARNING · BI
+            </p>
+
+            <h1>Rossmann – Försäljningsanalys</h1>
+
+            <p>
+                Prediktiv modellering och analys av
+                försäljningsdata inom detaljhandeln.
+            </p>
+
+            <p class="note">
+                Individuellt utbildningsprojekt –
+                Business Intelligence II
+            </p>
+
+        </section>
+
+        <section class="project-metrics">
+
+            <div class="metric">
+                <strong>0,821</strong>
+                <span>R² med kundantal</span>
+            </div>
+
+            <div class="metric">
+                <strong>0,188</strong>
+                <span>R² utan kundantal</span>
+            </div>
+
+            <div class="metric">
+                <strong>2</strong>
+                <span>Datakällor</span>
+            </div>
+
+            <div class="metric">
+                <strong>4</strong>
+                <span>Utvärderingsmått</span>
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Bakgrund och syfte</h2>
+
+            <p>
+                Projektet syftade till att analysera
+                Rossmanns försäljningsdata och undersöka
+                vilka faktorer som påverkar försäljningen,
+                samt utvärdera möjligheten att prediktera
+                försäljningsutfall med hjälp av statistisk
+                modellering.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Databearbetning och ETL</h2>
+
+            <p>
+                Två CSV-filer med försäljningsdata och
+                butiksinformation importerades och
+                kombinerades i Python.
+                Datamaterialet rensades och transformerades
+                inför den prediktiva analysen.
+            </p>
+
+            <div class="tags">
+                <span>Sammanfogning av dataset</span>
+                <span>Medianimputering</span>
+                <span>Standardisering</span>
+                <span>One-hot encoding</span>
+                <span>Datafiltrering</span>
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Prediktiv modellering</h2>
+
+            <p>
+                Multipel linjär regression användes för
+                att modellera sambandet mellan försäljning
+                och flera förklarande variabler.
+                Datamaterialet delades upp i tränings-
+                och testdata, och bearbetning samt
+                modellering strukturerades med pipelines.
+            </p>
+
+            <div class="tags">
+                <span>Multipel linjär regression</span>
+                <span>Scikit-learn</span>
+                <span>Train/test split</span>
+                <span>R²</span>
+                <span>RMSE</span>
+                <span>MAE</span>
+                <span>MSE</span>
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Resultat och metodkritik</h2>
+
+            <p>
+                Modellen som inkluderade kundantal
+                uppnådde ett R²-värde på 0,821.
+                När kundantal exkluderades sjönk
+                förklaringsgraden till 0,188.
+            </p>
+
+            <p class="note">
+                Resultatet illustrerar betydelsen av
+                variabelval. Eftersom det faktiska
+                kundantalet inte nödvändigtvis är känt
+                vid tidpunkten för en prognos kan den
+                högre förklaringsgraden inte direkt
+                tolkas som framtida prognosprecision.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Visualisering i Power BI</h2>
+
+            <p>
+                Bearbetad data exporterades från Python
+                och importerades i Power BI, där en
+                interaktiv dashboard användes för analys
+                av försäljningsmönster, kundantal
+                och kampanjer.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Kompetenser projektet demonstrerar</h2>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-learn</span>
+                <span>Power BI</span>
+                <span>ETL</span>
+                <span>Maskininlärning</span>
+                <span>Statistik</span>
+                <span>Modellutvärdering</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Max B Liljenberg
+    </footer>
+
+</body>
+
+</html>
