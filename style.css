@@ -564,3 +564,36 @@ a:focus-visible {
     font-size: 24px;
     cursor: pointer;
 }
+
+/* Projektfilter */
+
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+
+.filter-btn {
+    background-color: #191c20;
+    color: #b0b7bf;
+    border: 1px solid #363b40;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    color: #a8ebd1;
+    border-color: #a8ebd1;
+}
+
+.filter-btn.active {
+    background-color: #a8ebd1;
+    color: #111316;
+    border-color: #a8ebd1;
+}
