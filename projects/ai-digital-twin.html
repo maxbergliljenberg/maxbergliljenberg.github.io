@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Digital Twin | Max B Liljenberg</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-links">
+                <a href="../index.html#start">Startsida</a>
+                <a href="../index.html#projekt">Projekt</a>
+                <a href="../index.html#kontakt">Kontakt</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="project-detail">
+
+        <a class="back-link" href="../index.html#projekt">
+            ← Alla projekt
+        </a>
+
+        <section class="detail-hero">
+
+            <p class="eyebrow">
+                ARTIFICIAL INTELLIGENCE · BUSINESS INTELLIGENCE · SUPPLY CHAIN
+            </p>
+
+            <h1>AI Digital Twin</h1>
+
+            <p>
+                En simuleringsbaserad digital tvilling för industriella
+                produktions- och materialflöden med prediktiv analys,
+                ekonomisk optimering och AI-baserat beslutsstöd.
+            </p>
+
+            <div class="detail-buttons">
+
+                <a class="button"
+                   href="https://ai-digital-twin-max.streamlit.app/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Testa applikationen ↗
+                </a>
+
+                <a class="button button-outline"
+                   href="https://github.com/maxbergliljenberg/ai-digital-twin"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visa källkod ↗
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="project-metrics">
+
+            <div class="metric">
+                <strong>150 514</strong>
+                <span>Simuleringshändelser</span>
+            </div>
+
+            <div class="metric">
+                <strong>489</strong>
+                <span>Godkända automatiserade tester</span>
+            </div>
+
+            <div class="metric">
+                <strong>94,44 %</strong>
+                <span>AI-träffsäkerhet i benchmark</span>
+            </div>
+
+            <div class="metric">
+                <strong>30/30</strong>
+                <span>Godkända holdout-frågor</span>
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Bakgrund och syfte</h2>
+
+            <p>
+                Projektet undersöker hur simulering, dataanalys och
+                artificiell intelligens kan användas för att identifiera
+                produktionsproblem, förbättra materialflöden och skapa
+                beslutsunderlag inom industriell verksamhet.
+            </p>
+
+            <p>
+                Systemet möjliggör analys av sambandet mellan
+                produktionskapacitet, internlogistik, lager, kundbehov
+                och ekonomiska konsekvenser. Användaren kan modellera
+                en fabrik, simulera störningar och undersöka alternativa
+                åtgärder innan ett beslut fattas.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Executive Dashboard</h2>
+
+            <figure class="report-figure">
+
+                <button class="report-image-button"
+                        onclick="document.getElementById('twin-image-dialog').showModal()"
+                        aria-label="Förstora Executive Dashboard">
+
+                    <img src="../images/ai-digital-twin.png"
+                         alt="Executive Dashboard i AI Digital Twin">
+
+                </button>
+
+                <figcaption>
+                    Övergripande beslutsstöd för produktion,
+                    leveransprecision och fabriksresultat.
+                    Klicka på bilden för att förstora.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Så fungerar lösningen</h2>
+
+            <div class="pipeline">
+                <span>Fabriksmodell</span>
+                →
+                <span>Simulering</span>
+                →
+                <span>ETL</span>
+                →
+                <span>Datalager</span>
+                →
+                <span>Analys och beslutsstöd</span>
+            </div>
+
+            <p>
+                En diskret händelsesimulering genererar data om
+                produktion, transporter, materialförbrukning, lager,
+                leverantörsleveranser och kundorder.
+            </p>
+
+            <p>
+                Data valideras och bearbetas genom en ETL-pipeline
+                innan den lagras i ett DuckDB-baserat datalager med
+                fakta- och dimensionstabeller. Resultaten används
+                för visualisering, diagnostik, optimering och AI-analys.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Systemets funktioner</h2>
+
+            <ul>
+
+                <li>
+                    <strong>Factory Builder:</strong>
+                    konfigurering av produktionslinjer, lager,
+                    truckar och materialflöden.
+                </li>
+
+                <li>
+                    <strong>Business Intelligence:</strong>
+                    analys av produktion, transporter, lagernivåer,
+                    leveransprecision och ekonomiska nyckeltal.
+                </li>
+
+                <li>
+                    <strong>Scenario Simulator:</strong>
+                    simulering av produktionsstörningar och alternativa
+                    produktionsförutsättningar.
+                </li>
+
+                <li>
+                    <strong>Root Cause Analysis:</strong>
+                    diagnostisk och kontrafaktisk analys av avvikelser.
+                </li>
+
+                <li>
+                    <strong>Predictive Analytics:</strong>
+                    prognostisering och riskklassificering med
+                    maskininlärning.
+                </li>
+
+                <li>
+                    <strong>Optimization:</strong>
+                    utvärdering av övertidsstrategier utifrån
+                    produktionsmål, leveranskrav och kostnader.
+                </li>
+
+                <li>
+                    <strong>AI Business Agent:</strong>
+                    verksamhetsanalys med naturligt språk och
+                    fabriksanpassade analysverktyg.
+                </li>
+
+            </ul>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Exempel på affärsanalys</h2>
+
+            <p>
+                En produktionsstörning på åtta timmar i en
+                komponentlinje reducerar fabrikens produktion
+                från 1 800 till 1 724 färdiga produkter.
+            </p>
+
+            <div class="pipeline">
+                <span>1 800 produkter</span>
+                →
+                <span>Produktionsstörning</span>
+                →
+                <span>1 724 produkter</span>
+                →
+                <span>Optimering</span>
+                →
+                <span>1 814 produkter</span>
+            </div>
+
+            <p>
+                Optimeringsmodulen identifierar sex timmars övertid
+                för hela fabriken som den mest kostnadseffektiva
+                genomförbara strategin bland de undersökta alternativen,
+                givet ett produktionsmål på 1 800 produkter och ett
+                leveranskrav på minst 95 procent.
+            </p>
+
+            <p>
+                Produktionsmålet uppnås, men redan missade
+                kundleveranser innebär att fill rate fortfarande
+                uppgår till 96,89 procent.
+            </p>
+
+            <p>
+                Analysen illustrerar varför produktionsvolym,
+                leveransprecision och ekonomiska konsekvenser
+                behöver bedömas tillsammans.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Maskininlärning</h2>
+
+            <p>
+                Produktionsprognoserna baseras på 300 unika
+                simuleringskonfigurationer. Flera regressionsmodeller
+                jämfördes genom korsvalidering, där Random Forest
+                valdes utifrån prognosprecision.
+            </p>
+
+            <p>
+                Modellen uppnådde ett genomsnittligt absolut fel
+                på cirka 0,12 färdiga produkter på ordinarie testdata.
+                Vid stressutvärdering med interpolation och
+                extrapolation ökade felet till 12,56 respektive
+                16,58 produkter.
+            </p>
+
+            <p>
+                Resultaten visar betydelsen av att verifiera
+                modellens generaliseringsförmåga och att använda
+                fullständig simulering som kontroll när förutsättningarna
+                avviker från träningsdata.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>AI-agent och utvärdering</h2>
+
+            <p>
+                AI-agenten använder GPT-OSS 120B via Groq och
+                OpenRouter. Den har tillgång till fabriksanpassade
+                analysverktyg för att hämta nyckeltal, jämföra
+                scenarier och genomföra simuleringar, diagnostik
+                och optimering.
+            </p>
+
+            <section class="project-metrics">
+
+                <div class="metric">
+                    <strong>51,11 %</strong>
+                    <span>Ursprunglig agent</span>
+                </div>
+
+                <div class="metric">
+                    <strong>94,44 %</strong>
+                    <span>Förbättrad agent</span>
+                </div>
+
+                <div class="metric">
+                    <strong>+43,33</strong>
+                    <span>Procentenheters förbättring</span>
+                </div>
+
+                <div class="metric">
+                    <strong>100 %</strong>
+                    <span>Holdout, 30 frågor</span>
+                </div>
+
+            </section>
+
+            <p>
+                AI-agenten utvärderades med 100 benchmarkfrågor,
+                varav 90 bedömdes automatiskt mot fördefinierade
+                facit och 10 genom separat robusthetsbedömning.
+            </p>
+
+            <p>
+                Genom systematisk felanalys och förbättring av
+                agentens verktyg ökade antalet korrekta svar på
+                de strukturerade frågorna från 46 till 85 av 90.
+                Ett efterföljande holdout-test med 30 tidigare
+                oanvända frågor och nya syntetiska simuleringar
+                resulterade i 30 korrekta svar.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Teknik och metod</h2>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>DuckDB</span>
+                <span>SimPy</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Scikit-learn</span>
+                <span>Plotly</span>
+                <span>Streamlit</span>
+                <span>Graphviz</span>
+                <span>GPT-OSS 120B</span>
+                <span>Groq</span>
+                <span>OpenRouter</span>
+                <span>Pytest</span>
+                <span>GitHub</span>
+            </div>
+
+            <p>
+                Projektet omfattar hela utvecklingskedjan från
+                fabriksmodellering och datagenerering till
+                datakvalitet, analys, modellutvärdering och
+                driftsättning av ett interaktivt beslutsstödsystem.
+            </p>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Kompetenser projektet demonstrerar</h2>
+
+            <div class="tags">
+                <span>Business Intelligence</span>
+                <span>Data Engineering</span>
+                <span>ETL</span>
+                <span>Datamodellering</span>
+                <span>Datakvalitet</span>
+                <span>Diskret händelsesimulering</span>
+                <span>Maskininlärning</span>
+                <span>Prediktiv analys</span>
+                <span>AI-agenter</span>
+                <span>AI-utvärdering</span>
+                <span>Root Cause Analysis</span>
+                <span>Ekonomisk analys</span>
+                <span>Optimering</span>
+                <span>Supply Chain Management</span>
+                <span>Automatiserad testning</span>
+                <span>Driftsättning</span>
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <h2>Avgränsningar</h2>
+
+            <p class="note">
+                Projektet är utvecklat med syntetisk fabriksdata
+                och är inte anslutet till en verklig fabrik.
+                Produktionsvolymer, materialflöden och ekonomiska
+                antaganden är konstruerade för analysändamål.
+                Modellernas utvärderingsresultat avser den
+                undersökta simuleringsmiljön och ska inte
+                tolkas som verifierad prestanda i verklig
+                industriell drift.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Max B Liljenberg
+    </footer>
+
+    <dialog id="twin-image-dialog" class="image-dialog">
+
+        <button class="close-image"
+                onclick="document.getElementById('twin-image-dialog').close()"
+                aria-label="Stäng bilden">
+            ✕
+        </button>
+
+        <img src="../images/ai-digital-twin.png"
+             alt="Förstorad Executive Dashboard">
+
+    </dialog>
+
+    <script>
+
+        const twinImageDialog =
+            document.getElementById("twin-image-dialog");
+
+        twinImageDialog.addEventListener("click", event => {
+
+            if (event.target === twinImageDialog) {
+                twinImageDialog.close();
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
