@@ -37,116 +37,233 @@
             <h1>Marknadsanalys med SCB-data</h1>
 
             <p>
-                Datadriven kartläggning av potentiella
-                företagskunder inom utvalda geografiska
-                marknader och branscher.
+                Ett självständigt BI-projekt som kartlägger och
+                prioriterar potentiella kundföretag för en BI-konsultverksamhet
+                i nordöstra Skåne och Blekinge – från API-integration
+                och ETL till datalager och affärsanalys.
             </p>
 
-            <p class="note">Projekt under utveckling</p>
+            <div class="detail-buttons">
+                <a class="button" href="#power-bi">Visa Power BI-rapport ↓</a>
+                <a class="button button-outline"
+                   href="https://github.com/maxbergliljenberg/bi-market-analysis"
+                   target="_blank" rel="noopener noreferrer">
+                    Visa källkod ↗
+                </a>
+            </div>
 
         </section>
 
-        <section class="project-metrics">
+        <section class="project-metrics" aria-label="Projektets nyckeltal">
 
             <div class="metric">
                 <strong>47 789</strong>
-                <span>Hämtade företagsposter</span>
+                <span>Hämtade registerposter</span>
             </div>
 
             <div class="metric">
                 <strong>489</strong>
-                <span>Potentiella kunder</span>
+                <span>Potentiella kundföretag</span>
             </div>
 
             <div class="metric">
-                <strong>10</strong>
-                <span>Kommuner</span>
+                <strong>180</strong>
+                <span>Prioriterade kundföretag</span>
             </div>
 
             <div class="metric">
-                <strong>0</strong>
-                <span>Identifierade dubbletter</span>
+                <strong>36,8 %</strong>
+                <span>Andel i prioriterat segment</span>
             </div>
 
         </section>
 
         <section class="detail-section">
-
             <h2>Bakgrund och syfte</h2>
-
             <p>
-                Projektets syfte är att identifiera
-                potentiella kunder för en BI-konsultverksamhet
-                genom systematisk marknadsanalys baserad
-                på företagsdata från SCB.
+                Syftet är att skapa ett beslutsunderlag för geografisk prioritering,
+                branschspecialisering och fortsatt kundundersökning.
+                Genom att kombinera offentlig företagsstatistik med ekonomiska
+                urvalskriterier går det att identifiera relevanta marknadssegment
+                för externa BI-tjänster.
             </p>
-
         </section>
 
         <section class="detail-section">
-
             <h2>Avgränsningar</h2>
-
             <p>
-                Analysen omfattar aktiva aktiebolag med
-                10–49 anställda och en omsättning på minst
-                10 miljoner kronor inom utvalda kommuner
-                och branscher.
+                Analysen omfattar aktiva aktiebolag med 10–49 anställda och
+                minst 10 miljoner kronor i årsomsättning. Urvalet inkluderar
+                tio kommuner och fem branschgrupper: tillverkningsindustri,
+                byggverksamhet, partihandel, detaljhandel samt transport och
+                magasinering. Branschen bestäms av företagets primära SNI-kod.
+                Geografin avser företagets registrerade säteskommun.
             </p>
-
         </section>
 
         <section class="detail-section">
-
-            <h2>Databearbetning och metod</h2>
+            <h2>Teknisk arkitektur och ETL</h2>
 
             <div class="pipeline">
                 <span>SCB API</span>
                 →
-                <span>Python</span>
+                <span>Python ETL</span>
                 →
-                <span>Datakvalitet</span>
+                <span>SQL Server Staging</span>
                 →
-                <span>SQL</span>
+                <span>Data Warehouse</span>
                 →
                 <span>Power BI</span>
             </div>
 
             <p class="note">
-                SQL-bearbetning och den slutliga
-                Power BI-rapporten kompletteras när
-                projektet färdigställs.
+                API-anropen hanteras med paginering och en API-nyckel
+                som läses från en miljövariabel. Python används för
+                kvalitetskontroller, filtrering och klassificering.
+                Bearbetade data läses in i SQL Server, där
+                stagingtabellen omvandlas till ett dimensionellt datalager.
+                Power BI ansluter till datalagret, och DAX används
+                för nyckeltal och segmentanalys.
             </p>
-
         </section>
 
         <section class="detail-section">
-
-            <h2>Resultat hittills</h2>
-
+            <h2>Datakvalitet och validering</h2>
             <p>
-                Av 47 789 hämtade företagsposter uppfyllde
-                489 företag analysens urvalskriterier.
-                Kristianstad och Hässleholm hade flest
-                potentiella kunder inom det undersökta området.
+                Antalet hämtade poster stämdes av mot SCB:s count-endpoint
+                per kommun. Totalt hämtades samtliga 47 789 förväntade poster.
+                Kontrollerna visade inga dubbletter, saknade organisationsnummer
+                eller avvikelser i kommunkoderna. Det slutliga urvalet på
+                489 företag validerades mellan Python, SQL Server och Power BI.
+                Samtliga utvalda företag hade omsättningsår 2025.
+            </p>
+        </section>
+
+        <section class="detail-section" id="power-bi">
+            <h2>Power BI – marknadsöversikt</h2>
+            <p>
+                Rapporten visar kundunderlagets storlek och fördelning
+                över kommuner och branscher. Slicers för kommun, bransch,
+                omsättningsklass och anställningsklass gör det möjligt
+                att utforska segmenten i Power BI Desktop.
             </p>
 
+            <figure class="report-figure">
+                <a class="report-image-button"
+                   href="../images/scb-market-overview.png"
+                   target="_blank" rel="noopener noreferrer"
+                   data-report-image
+                   aria-label="Förstora: Marknadsöversikt med 489 företag, 10 kommuner och 151 unika SNI-koder">
+                    <img src="../images/scb-market-overview.png"
+                         alt="Marknadsöversikt med 489 företag, 10 kommuner och 151 unika SNI-koder" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Marknadsöversikt med fyra nyckeltal och fördelning per bransch och kommun. Klicka på bilden för att förstora.</figcaption>
+            </figure>
+            <p class="note">
+                Här visas skärmbilder från den färdiga rapporten, inte en
+                inbäddad interaktiv Power BI-rapport.
+            </p>
         </section>
 
         <section class="detail-section">
+            <h2>Power BI – segmentanalys</h2>
+            <p>
+                Ett prioriterat segment definierades som företag med
+                20–49 anställda och minst 20 Mkr i omsättning.
+                Matrisen visar geografiska och branschmässiga koncentrationer,
+                medan diagrammen ger en bild av företagens storleksfördelning.
+            </p>
 
+            <figure class="report-figure">
+                <a class="report-image-button"
+                   href="../images/scb-segment-analysis.png"
+                   target="_blank" rel="noopener noreferrer"
+                   data-report-image
+                   aria-label="Förstora: Segmentanalys med 180 prioriterade företag, omsättningsklasser och matris över kommun och bransch">
+                    <img src="../images/scb-segment-analysis.png"
+                         alt="Segmentanalys med 180 prioriterade företag, omsättningsklasser och matris över kommun och bransch" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Segmentanalys med prioriterat kundunderlag, företagsstorlek och värmekarta. Klicka på bilden för att förstora.</figcaption>
+            </figure>
+        </section>
+
+        <section class="detail-section">
+            <h2>Dimensionell datamodell</h2>
+            <p>
+                Datalagret är uppbyggt som ett stjärnschema med en faktatabell
+                och sex dimensioner: företag, kommun, bransch, anställningsklass,
+                omsättningsklass och datum. Faktatabellens granularitet är
+                ett företag per datainsamlingstillfälle. Modellens relationer
+                möjliggör filtrering av de DAX-baserade nyckeltalen.
+            </p>
+
+            <figure class="report-figure">
+                <a class="report-image-button"
+                   href="../images/scb-data-model.png"
+                   target="_blank" rel="noopener noreferrer"
+                   data-report-image
+                   aria-label="Förstora: Stjärnschema med fact_market_snapshot och sex dimensionstabeller">
+                    <img src="../images/scb-data-model.png"
+                         alt="Stjärnschema med fact_market_snapshot och sex dimensionstabeller" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Datamodellen i Power BI, med en faktatabell och sex dimensionstabeller. Klicka på bilden för att förstora.</figcaption>
+            </figure>
+        </section>
+
+        <section class="detail-section">
+            <h2>Resultat och affärsmässiga slutsatser</h2>
+            <p>
+                Byggverksamhet (154 företag) och tillverkningsindustri
+                (147 företag) utgör tillsammans 61,6 % av underlaget.
+                Kristianstad (138 företag) och Hässleholm (95 företag)
+                står tillsammans för 47,6 %. Det prioriterade segmentet
+                omfattar 180 företag, motsvarande 36,8 % av kundunderlaget.
+                Resultatet ger en grund för att prioritera branscher
+                och geografiska marknader i nästa steg.
+            </p>
+            <p class="note">
+                Analysen avser ett datainsamlingstillfälle och bygger på
+                företagsklasser, inte exakta omsättnings- eller anställningsvärden.
+                Faktiska analysbehov, befintlig BI-kompetens och betalningsvilja
+                har inte verifierats. De identifierade företagen är därför
+                potentiella kunder, inte bekräftad efterfrågan.
+            </p>
+        </section>
+
+        <section class="detail-section">
             <h2>Teknik och kompetenser</h2>
-
             <div class="tags">
-                <span>SCB API</span>
+                <span>REST API</span>
+                <span>JSON</span>
                 <span>Python</span>
                 <span>Pandas</span>
-                <span>Datakvalitet</span>
-                <span>Marknadsanalys</span>
+                <span>PyODBC</span>
                 <span>ETL</span>
-                <span>Företagsekonomi</span>
+                <span>SQL Server</span>
+                <span>T-SQL</span>
+                <span>Datakvalitet</span>
+                <span>Stjärnschema</span>
+                <span>Datamodellering</span>
+                <span>Power BI</span>
+                <span>DAX</span>
+                <span>Marknadsanalys</span>
+                <span>GitHub</span>
             </div>
 
+            <p>
+                Datakälla: SCB:s allmänna företagsregister (AFR).
+                Källkod, SQL-skript och dokumentation finns på GitHub.
+                API-nycklar, företagsdata och Power BI-filen med
+                underliggande data publiceras inte.
+            </p>
+
+            <div class="detail-buttons">
+                <a class="button"
+                   href="https://github.com/maxbergliljenberg/bi-market-analysis"
+                   target="_blank" rel="noopener noreferrer">
+                    Utforska projektet på GitHub ↗
+                </a>
+            </div>
         </section>
 
     </main>
@@ -154,6 +271,36 @@
     <footer>
         Max B Liljenberg
     </footer>
+
+    <dialog id="image-dialog" class="image-dialog" aria-label="Förstorad rapportbild">
+        <button class="close-image" type="button" aria-label="Stäng bilden">✕</button>
+        <img src="../images/scb-market-overview.png" alt="Förstorad rapportbild">
+    </dialog>
+
+    <script>
+        const imageDialog = document.getElementById("image-dialog");
+        const dialogImage = imageDialog.querySelector("img");
+
+        document.querySelectorAll("[data-report-image]").forEach(link => {
+            link.addEventListener("click", event => {
+                if (typeof imageDialog.showModal !== "function" ||
+                    event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+                event.preventDefault();
+                dialogImage.src = link.href;
+                dialogImage.alt = link.querySelector("img").alt;
+                imageDialog.showModal();
+            });
+        });
+
+        imageDialog.querySelector(".close-image").addEventListener("click", () => {
+            imageDialog.close();
+        });
+
+        imageDialog.addEventListener("click", event => {
+            if (event.target === imageDialog) imageDialog.close();
+        });
+    </script>
 
 </body>
 
